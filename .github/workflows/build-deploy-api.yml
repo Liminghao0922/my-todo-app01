@@ -32,7 +32,7 @@ jobs:
           service_principal_password: ${{ fromJson(secrets.AZURE_CREDENTIALS).clientSecret }}
           tenant: ${{ fromJson(secrets.AZURE_CREDENTIALS).tenantId }}
           registry: ${{ vars.ACR_NAME }}
-          repository: ${{ vars.REPOSITORY }}
+          repository: todomanagement-api
           tag: latest
           dockerfile: Dockerfile
           folder: src/api
